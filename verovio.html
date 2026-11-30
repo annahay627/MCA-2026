@@ -74,16 +74,16 @@
         <p>While MusicXML and MEI are both open-source formats for encoding music documents, they vary in the structure of their files.</p>
         <p>For example:</p>
         <p><b>Time</b></p>
-        <li><b>MusicXML: Represented by individual elements (holds the content) tagged <duration>.This element is nested within the parent <note> element.</b></li>
-        <ul><li><b>MEI: Represented as attributes (describes the content) contained within each <note> or <chord> element. Can be found as "dur" and "dur.ppq."</b></li>
+         <ul><li><b>MusicXML:</b> Represented by individual elements (holds the content) tagged <duration>.This element is nested within the parent <note> element.</li>
+       <li><b>MEI:</b> Represented as attributes (describes the content) contained within each <note> or <chord> element. Can be found as "dur" and "dur.ppq."</li>
         </ul>
         <p><b>Pitch</b></p>
-        <li><b>MusicXML: Listed as <pitch> element within the parent <note> element.</b></li>
-        <ul><li><b>MEI: Listed as attributes "oct" and "pname" within <note> element.</b></li>
+         <ul><li><b>MusicXML:</b> Listed as <pitch> element within the parent <note> element.</li>
+       <li><b>MEI:</b> Listed as attributes "oct" and "pname" within <note> element.</li>
         </ul>
         <p><b>Instrumentation</b></p>
-        <li><b>MusicXML: The piano and contralo parts are listed as <part-name> elements within parent <part-list> element.</b></li>
-        <ul><li><b>MEI: Instruments are attributes within <staffGrp> and <staffDef> elements.</b></li>
+        <ul><li><b>MusicXML:</b> The piano and contralo parts are listed as <part-name> elements within parent <part-list> element.</li>
+        <li><b>MEI:</b> Instruments are attributes within <staffGrp> and <staffDef> elements.</li>
         </ul>
       <p>Such differences impact the purposes for which these formats are best employed. MusicXML is stronger as an exchange format, as its files look similar between different notation software and it better captures visual information about the notated piece. Meanwhile, MEI files are much shorter and more precise than MusicXML files, making them better for scholarly use.</p> 
     </div>
