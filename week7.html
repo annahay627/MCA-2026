@@ -36,7 +36,7 @@
 </ul>
 <p>Link to updated MEI file <a href="https://github.com/annahay627/MCA-2026/blob/master/data/Wind3.mei">here.</a></p>
 <p><i>Discuss why you have made the choices you made.</i></p>
-<p>For genre classification, I added a new grouping mechanism for non-bibliographic information, &lt;workList&gt;. This is because genre provides descriptive information about the song rather than publication information. As the MEI guidelines advised that genre is typically included in the &lt;classification&gt; element, I added it there. I also added the &lt;title> element within the &lt;workList&gt; to further clarify the work that I am classifying as being in the jazz genre. I chose jazz as the genre for the piece based on available metadata for the song that I found on AppleMusic.<br>For including licensing in the MEI file, I followed MEI’s guidelines and added the information within the &lt;availability&gt; element of the &lt;pubStmt&gt; element. I then used the &lt;useRestrict&gt; sub-element to contain my licensing data about user restrictions. For licensing, I am aware that I transcribed my MuseScore file based on a PDF from another MuseScore user. Furthermore, the original sheet music was composed and written by Dimitri Tiomkin and Ned Washington. As such, I felt that I am many layers away from ownership of this score, apart from having transcribed it. So, I restricted use of my work to academic purposes, like how it is being used for this course.</p>
+<p>For genre classification, I added a new grouping mechanism for non-bibliographic information, &lt;workList&gt;. This is because genre provides descriptive information about the song rather than publication information. As the MEI guidelines advised that genre is typically included in the &lt;classification&gt; element, I added it there. I also added the &lt;title> element within the &lt;workList&gt; to further clarify the work that I am classifying as being in the jazz genre. I chose jazz as the genre for the piece based on available metadata for the song that I found on AppleMusic.<br><br>For including licensing in the MEI file, I followed MEI’s guidelines and added the information within the &lt;availability&gt; element of the &lt;pubStmt&gt; element. I then used the &lt;useRestrict&gt; sub-element to contain my licensing data about user restrictions. For licensing, I am aware that I transcribed my MuseScore file based on a PDF from another MuseScore user. Furthermore, the original sheet music was composed and written by Dimitri Tiomkin and Ned Washington. As such, I felt that I am many layers away from ownership of this score, apart from having transcribed it. So, I restricted use of my work to academic purposes, like how it is being used for this course.</p>
 <h3>Task 2: Rendering revised MEI metadata along with score on an HTML page</h3>
   
   <div id="MEImeta"></div>
@@ -59,7 +59,7 @@
   <script>
     // Get, parse, and show TEI data
     var CETEIcean = new CETEI()
-    CETEIcean.getHTML5("data/example2.mei", function(data) {
+    CETEIcean.getHTML5("data/Wind3.mei", function(data) {
       document.getElementById("TEI").appendChild(data)
     })
     // Get, parse and show MEI header data
@@ -69,7 +69,7 @@
         mei: "http://www.music-encoding.org/ns/mei"
       }
     })
-    CETEI4MEI.getHTML5("data/example2.mei", function(data) {
+    CETEI4MEI.getHTML5("data/Wind3.mei", function(data) {
       // get header
       var meiHead = data.querySelector('mei-meiHead')
       document.getElementById("MEImeta").appendChild(meiHead)
@@ -83,7 +83,7 @@
         scale: 50,
         adjustPageHeight: true
     })
-    fetch("data/example2.mei").then(function( response ) {
+    fetch("data/Wind3.mei").then(function( response ) {
         response.text().then(function( data ) {
           var svg = vrvToolkit.renderData(data, {})
           document.getElementById('MEI').innerHTML = svg
