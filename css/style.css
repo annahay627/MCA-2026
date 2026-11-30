@@ -1,4 +1,48 @@
 /* Add your own CSS rules here */
+<!-- font imports -->
+   @font-face {
+  font-family: "myfont";
+  src: url("myfont.woff2")format('woff2');
+}
+
+    @font-face {
+        font-family: "lemonmilk";
+        src: url(".../.../MCA-2026/css/LEMONMILK-Regular.otf");
+        font-weight: normal;
+    }
+
+    @font-face {
+        font-family: "lemonmilk.bold";
+        src: url(".../.../MCA-2026/css/LEMONMILK-Bold.otf");
+        font-weight: bold;
+    }
+<!-- general setup -->
+    body {
+        margin: 2em;
+        font-family: "lemonmilk";
+        line-height: 1.333em;
+    }
+
+    article {
+        font-family: "lemonmilk"
+    }
+
+    header {
+        text-align: center;
+        font-family: "lemonmilk.bold";
+        color: #2A1FAA;
+    }
+
+    .topnav {
+        text-align: center;
+        font-family: arial;
+    }
+
+    .center {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
 #description {
   margin: 0 0 1em 0;
 }
