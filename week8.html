@@ -1,1 +1,128 @@
+<!DOCTYPE html>
+<html>
 
+<head>
+<title> Music Curation And Analysis </title>
+<!-- style sheet -->
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+<!-- code for html table styles via w3 schools -->
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+</style>
+</head>
+
+<body>
+<header><span style="font-family:'lemonmilk.bold'">
+  <h1>Music Curation and Analysis</h1>
+</span></header>
+<div class="topnav">
+  <a href="index.html">Home</a>
+  <a href="week1.html">Week 1</a>
+  <a href="week2.html">Week 2</a>
+  <a href="verovio.html">Week 3</a>
+  <a href="week4.html">Week 4</a>
+  <a href="week5.html">Week 5</a>
+   <a href="week7.html">Week 7</a>
+  <a href="week8.html">Week 8</a>
+   <a href="week9.html">Week 9</a>
+  <a href="week10.html">Week 10</a>
+</div>
+ <span style="font-family:'lemonmilk.bold'">
+                    <h2>Week 8: Music as Sound</h2>
+                </span>
+
+<h3>Task 1: Finding and describing 3 audio tracks relating to Nina Simone</h3>
+  <table>
+  <tr>
+    <th>Title</th>
+    <th>Artist</th>
+    <th>Composer</th>
+     <th>Copyright Information</th>
+    <th>Genre</th>
+    <th>Source</th>
+     <th>File format</th>
+    <th>Number of channels</th>
+    <th>Sample rate</th>
+    <th>Bits per second</th>
+    <th>Duration</th>
+    <th>Size</th>
+  </tr>
+  <tr>
+    <td>Wild is the Wind</td>
+    <td>Nina Simone </td>
+    <td>Ned Washington & Dimitri Tiomkin</td>
+    <td>℗ 2013 The Verve Music Group, a Division of UMG Recordings, Inc.</td>
+    <td>Jazz</td>
+    <td><a href="https://archive.org/details/pleasebringithome/Wild+Is+The+Wind+(Live).mp3">Internet Archive/Radio FREE Crockett</a></td>
+    <td>MP3 Audio</td>
+    <td>2</td>
+    <td>44.1 kHz</td>
+    <td>128 kbps</td>
+    <td>6m56s</td>
+    <td>6.7MB</td>
+  </tr>
+  <tr>
+    <td>Angel of the Morning</td>
+    <td>Nina Simone </td>
+    <td>Chip Taylor</td>
+    <td>℗ 2011 Sony Music Entertainment</td>
+    <td>Jazz</td>
+    <td><a href="https://archive.org/details/pleasebringithome/Angel+of+the+Morning.mp3">Internet Archive/Radio FREE Crockett</a></td>
+    <td>MP3 Audio</td>
+    <td>2</td>
+    <td>44.1 kHz</td>
+    <td>128 kbps</td>
+    <td>3m31s</td>
+    <td>3.4MB</td>
+  </tr>
+  <tr>
+    <td>I Love You Porgy</td>
+    <td>Nina Simone </td>
+    <td>Dubose Heyward, George Gershwin & Ira Gershwin</td>
+    <td>℗ 1966 Rhino Entertainment Company, a Warner Music Group Company</td>
+    <td>Jazz</td>
+    <td><a href="https://archive.org/details/pleasebringithome/I+Loves+You+Porgy.mp3">Internet Archive/Radio FREE Crockett</a></td>
+    <td>MP3 Audio</td>
+    <td>2</td>
+    <td>44.1 kHz</td>
+    <td>128 kbps</td>
+    <td>4m8s</td>
+    <td>4MB</td>
+  </tr>
+</table>
+<h3>Task 2: Performing basic analysis of the 3 tracks in SonicVisualizer</h3>
+<p><b>Wild is the Wind</b></p>
+<p>waveform:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/wind-wav.png?raw=true" width="90%">
+<p>spectrogram:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/wind-spectrogram.png?raw=true" width="90%">
+<p><b>Angel of the Morning</b></p>
+<p>waveform:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/angel-wav.png?raw=true" width="90%">
+<p>spectrogram:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/angel-spectrogram.png?raw=true" width="90%">
+<p><b>I Love You Porgy</b></p>
+<p>waveform:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/porgy-wav.png?raw=true" width="90%">
+<p>spectrogram:</p>
+<img src="https://github.com/ahayes627/MCA-2026/blob/master/pictures/porgy-spectrogram.png?raw=true" width="90%">
+Task 3: Reflection
+<p><i>Describe at least one advantage of a time-frequency analysis over a waveform-based analysis. Provide at least one example of the identified advantage by referencing a specific subpart of the output from step 1.</i></p>
+<p>Waveform analyses show how amplitude changes over time. Using the height of the waves, it is possible to determine volume. Also, the zero-crossing rate, or number of times the waveform crosses the 0 line, can indicate pitch. Meanwhile, a time-frequency analysis is a frame-by-frame analysis of sound, containing information about frequencies over time. Therefore, a time-frequency analysis is good for determining resonance. This makes it possible to tell instruments apart, which is not evident with the waveform. For example, in “Wild is the Wind,” there is a part at the beginning of the song where it switches from piano to piano and vocals. Looking at the spectrogram, we can see this change corresponding to increased, thicker red lines of energy. Also, the lines appear wavier with the voice and steadier with the piano. In the waveform, we only see the two audio channels, which include both instruments together, increasing in loudness.</p>
+</body>
+</html>
