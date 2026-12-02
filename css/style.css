@@ -44,17 +44,15 @@
         margin-right: auto;
     }
 
-<!-- Help with image alignment via w3 schools -->
+.row {
+  display: flex;
+}
 .column {
-  float: left;
-  width: 33.33%;
+  flex: 33.33%;
   padding: 5px;
 }
-.row::after {
-  content: "";
-  clear: both;
-  display: table;
-}
+
+<!-- Help with image alignment via w3 schools -->
 
 #description {
   margin: 0 0 1em 0;
