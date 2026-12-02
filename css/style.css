@@ -43,6 +43,8 @@
         margin-left: auto;
         margin-right: auto;
     }
+
+<!-- Help with image alignment via w3 schools -->
 .column {
   float: left;
   width: 33.33%;
